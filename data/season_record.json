@@ -1,46 +1,47 @@
 {
   "elo_ratings": {
     "abilenechristian": 1490.0,
-    "airforce": 1509.7,
-    "akron": 1480.0,
-    "alabama": 1528.01,
-    "appalachianstate": 1499.17,
-    "arizona": 1500.84,
+    "airforce": 1499.71,
+    "akron": 1470.3,
+    "alabama": 1537.21,
+    "appalachianstate": 1509.77,
+    "arizona": 1510.61,
     "arizonastate": 1491.91,
     "arkansas": 1472.49,
     "arkansaspinebluff": 1490.0,
     "arkansasstate": 1489.72,
-    "army": 1528.35,
-    "auburn": 1502.45,
+    "army": 1537.24,
+    "auburn": 1493.2,
     "ballstate": 1480.92,
-    "baylor": 1510.29,
+    "baylor": 1509.55,
     "bethunecookman": 1490.0,
-    "boisestate": 1509.47,
+    "boisestate": 1518.34,
     "bostoncollege": 1501.35,
     "bowlinggreen": 1479.72,
     "bryant": 1490.0,
     "bucknell": 1490.58,
     "buffalo": 1489.98,
-    "byu": 1557.25,
-    "california": 1481.41,
-    "centralmichigan": 1490.86,
+    "byu": 1545.35,
+    "california": 1473.02,
+    "centralmichigan": 1481.14,
     "charlestonsouthern": 1490.05,
-    "charlotte": 1480.85,
-    "cincinnati": 1489.97,
+    "charlotte": 1471.17,
+    "cincinnati": 1501.85,
     "clemson": 1511.59,
     "coastalcarolina": 1461.39,
     "colorado": 1482.43,
     "coloradostate": 1470.84,
-    "connecticut": 1499.71,
-    "delaware": 1498.31,
-    "eastcarolina": 1490.02,
+    "connecticut": 1509.7,
+    "delaware": 1517.34,
+    "duke": 1510.0,
+    "eastcarolina": 1480.54,
     "easternillinois": 1490.0,
     "easternmichigan": 1499.42,
     "easttennesseestate": 1490.29,
     "florida": 1501.86,
     "floridaaandm": 1490.3,
-    "floridaatlantic": 1490.54,
-    "floridainternational": 1499.71,
+    "floridaatlantic": 1490.25,
+    "floridainternational": 1489.73,
     "floridastate": 1472.52,
     "fresnostate": 1480.56,
     "furman": 1490.0,
@@ -49,145 +50,145 @@
     "georgiastate": 1500.0,
     "georgiatech": 1491.13,
     "hawaii": 1490.0,
-    "houston": 1548.33,
+    "houston": 1538.53,
     "howard": 1479.75,
     "idaho": 1490.0,
-    "illinois": 1499.99,
-    "indiana": 1544.94,
+    "illinois": 1510.28,
+    "indiana": 1553.91,
     "indianastate": 1490.0,
-    "iowa": 1538.05,
-    "iowastate": 1492.97,
-    "jacksonvillestate": 1510.57,
-    "jamesmadison": 1520.0,
-    "kansas": 1481.64,
+    "iowa": 1527.54,
+    "iowastate": 1483.2,
+    "jacksonvillestate": 1520.25,
+    "jamesmadison": 1499.15,
+    "kansas": 1492.46,
     "kansasstate": 1519.18,
-    "kennesawstate": 1479.41,
-    "kentstate": 1490.57,
-    "kentucky": 1548.88,
+    "kennesawstate": 1481.7,
+    "kentstate": 1489.67,
+    "kentucky": 1556.97,
     "lafayette": 1490.0,
-    "liberty": 1519.74,
+    "liberty": 1528.58,
     "longislanduniversity": 1490.0,
     "louisiana": 1490.57,
     "louisianatech": 1490.29,
     "louisville": 1510.53,
-    "lsu": 1528.64,
-    "marshall": 1490.0,
+    "lsu": 1537.89,
+    "marshall": 1500.3,
     "maryland": 1480.38,
-    "massachusetts": 1499.42,
+    "massachusetts": 1489.43,
     "mcneese": 1490.57,
-    "memphis": 1508.33,
+    "memphis": 1517.8,
     "mercer": 1489.44,
     "merrimack": 1490.0,
-    "miamifl": 1556.39,
-    "miamioh": 1500.58,
-    "michigan": 1508.88,
-    "michiganstate": 1480.9,
-    "middletennessee": 1500.25,
-    "minnesota": 1520.26,
-    "mississippi": 1538.33,
-    "mississippistate": 1492.15,
+    "miamifl": 1565.26,
+    "miamioh": 1510.3,
+    "michigan": 1499.91,
+    "michiganstate": 1472.04,
+    "middletennessee": 1499.1,
+    "minnesota": 1530.77,
+    "mississippi": 1527.73,
+    "mississippistate": 1482.45,
     "missouri": 1527.25,
-    "missouristate": 1480.86,
+    "missouristate": 1481.09,
     "navy": 1480.01,
-    "ncstate": 1491.12,
+    "ncstate": 1480.86,
     "nebraska": 1501.05,
     "newhampshire": 1490.0,
     "newmexico": 1490.0,
-    "newmexicostate": 1489.75,
+    "newmexicostate": 1489.55,
     "norfolkstate": 1490.29,
     "northcarolina": 1510.84,
     "northcarolinaaandt": 1490.0,
     "northdakotastate": 1510.0,
     "northernillinois": 1490.0,
     "northerniowa": 1490.57,
-    "northtexas": 1500.29,
-    "northwestern": 1520.39,
+    "northtexas": 1510.29,
+    "northwestern": 1529.36,
     "notredame": 1545.83,
     "ohio": 1490.0,
     "ohiostate": 1549.87,
-    "oklahoma": 1502.46,
+    "oklahoma": 1512.16,
     "oklahomastate": 1510.54,
     "olddominion": 1490.0,
-    "oregon": 1509.94,
+    "oregon": 1499.65,
     "oregonstate": 1480.58,
     "pennstate": 1498.35,
-    "pittsburgh": 1516.94,
+    "pittsburgh": 1508.07,
     "portlandstate": 1489.99,
     "purdue": 1481.12,
-    "rice": 1480.28,
+    "rice": 1470.57,
     "richmond": 1489.71,
-    "rutgers": 1484.3,
-    "sacramentostate": 1479.71,
-    "samhouston": 1471.41,
+    "rutgers": 1475.34,
+    "sacramentostate": 1490.3,
+    "samhouston": 1452.21,
     "sandiegostate": 1489.71,
     "sanjosestate": 1490.56,
-    "smu": 1537.77,
-    "southalabama": 1500.58,
-    "southcarolina": 1501.41,
+    "smu": 1546.17,
+    "southalabama": 1490.28,
+    "southcarolina": 1512.72,
     "southern": 1490.29,
     "southernmississippi": 1489.73,
     "southflorida": 1500.01,
-    "stanford": 1481.93,
+    "stanford": 1492.2,
     "syracuse": 1510.29,
     "tarletonstate": 1510.0,
-    "tcu": 1481.12,
+    "tcu": 1471.92,
     "temple": 1480.56,
-    "tennessee": 1547.27,
+    "tennessee": 1535.96,
     "tennesseestate": 1490.0,
-    "texas": 1517.23,
-    "texasam": 1500.29,
+    "texas": 1527.83,
+    "texasam": 1491.08,
     "texasstate": 1499.73,
-    "texastech": 1556.13,
+    "texastech": 1544.25,
     "thecitadel": 1489.71,
-    "toledo": 1500.29,
-    "troy": 1500.85,
-    "tulane": 1491.94,
-    "tulsa": 1489.71,
+    "toledo": 1510.29,
+    "troy": 1511.09,
+    "tulane": 1501.62,
+    "tulsa": 1480.82,
     "uab": 1510.28,
     "ualbany": 1490.0,
     "ucdavis": 1490.3,
-    "ucf": 1490.56,
-    "ucla": 1520.6,
+    "ucf": 1492.37,
+    "ucla": 1529.47,
     "unlv": 1500.0,
-    "usc": 1545.9,
-    "utah": 1555.35,
+    "usc": 1534.61,
+    "utah": 1565.15,
     "utahstate": 1481.64,
     "utahtech": 1490.0,
     "utep": 1480.86,
     "utsa": 1510.85,
-    "vanderbilt": 1481.9,
+    "vanderbilt": 1473.8,
     "villanova": 1489.71,
-    "virginia": 1499.98,
+    "virginia": 1489.98,
     "virginiatech": 1510.26,
     "wakeforest": 1547.21,
     "washington": 1510.18,
-    "washingtonstate": 1470.03,
-    "westernkentucky": 1491.64,
-    "westernmichigan": 1500.3,
+    "washingtonstate": 1461.16,
+    "westernkentucky": 1482.11,
+    "westernmichigan": 1490.3,
     "westgeorgia": 1490.0,
-    "westvirginia": 1508.92,
-    "wisconsin": 1501.09,
-    "wyoming": 1510.02,
+    "westvirginia": 1518.12,
+    "wisconsin": 1512.37,
+    "wyoming": 1520.01,
     "youngstownstate": 1490.0
   },
   "model_calibration": {
-    "baseline_validation_mae": 14.235,
-    "calibrated_validation_mae": 14.379,
+    "baseline_validation_mae": 9.022,
+    "calibrated_validation_mae": 8.423,
     "minimum_observations": 40,
-    "observations": 63,
+    "observations": 100,
     "parameters": {
-      "elo_weight": 0.5,
-      "intercept": 0.0,
+      "elo_weight": 1.5,
+      "intercept": 5.4145,
       "market_anchor_weight": 0.7,
-      "points_per_play_weight": 0.5
+      "points_per_play_weight": 0.3487
     },
-    "reviewed_at": "2026-10-20T17:54:34.047029+00:00",
-    "status": "unchanged",
-    "validation_games": 12,
+    "reviewed_at": "2026-10-31T15:11:29.189692+00:00",
+    "status": "updated",
+    "validation_games": 20,
     "weekly_review": {
-      "completed_games": 29,
-      "mae": 12.972,
-      "week_start": "2026-10-12"
+      "completed_games": 37,
+      "mae": 10.143,
+      "week_start": "2026-10-19"
     }
   },
   "model_history": [
@@ -2360,12 +2361,12 @@
       "status": "pending"
     },
     {
-      "actual_home_margin": null,
+      "actual_home_margin": -3,
       "away_team": "Middle Tennessee",
       "elo_home_margin": -0.0,
       "event_id": "401871055",
-      "final_away_score": null,
-      "final_home_score": null,
+      "final_away_score": 26,
+      "final_home_score": 23,
       "home_team": "Florida International",
       "market_home_margin": 10.0,
       "parameters": {
@@ -2377,15 +2378,15 @@
       "points_per_play_home_margin": 7.0,
       "predicted_home_margin": 8.0,
       "start_time": "2026-10-20T23:00:00+00:00",
-      "status": "pending"
+      "status": "completed"
     },
     {
-      "actual_home_margin": null,
+      "actual_home_margin": 23,
       "away_team": "Missouri State",
       "elo_home_margin": 0.7,
       "event_id": "401871069",
-      "final_away_score": null,
-      "final_home_score": null,
+      "final_away_score": 38,
+      "final_home_score": 61,
       "home_team": "Delaware",
       "market_home_margin": 2.5,
       "parameters": {
@@ -2397,15 +2398,15 @@
       "points_per_play_home_margin": 2.5,
       "predicted_home_margin": 2.2,
       "start_time": "2026-10-20T23:00:00+00:00",
-      "status": "pending"
+      "status": "completed"
     },
     {
-      "actual_home_margin": null,
+      "actual_home_margin": 7,
       "away_team": "South Alabama",
       "elo_home_margin": -0.4,
       "event_id": "401871092",
-      "final_away_score": null,
-      "final_home_score": null,
+      "final_away_score": 13,
+      "final_home_score": 20,
       "home_team": "Marshall",
       "market_home_margin": -2.5,
       "parameters": {
@@ -2417,15 +2418,15 @@
       "points_per_play_home_margin": -7.2,
       "predicted_home_margin": -2.9,
       "start_time": "2026-10-20T23:30:00+00:00",
-      "status": "pending"
+      "status": "completed"
     },
     {
-      "actual_home_margin": null,
+      "actual_home_margin": -6,
       "away_team": "New Mexico State",
       "elo_home_margin": -0.7,
       "event_id": "401871070",
-      "final_away_score": null,
-      "final_home_score": null,
+      "final_away_score": 30,
+      "final_home_score": 24,
       "home_team": "Sam Houston",
       "market_home_margin": -2.5,
       "parameters": {
@@ -2437,15 +2438,15 @@
       "points_per_play_home_margin": -4.0,
       "predicted_home_margin": -2.5,
       "start_time": "2026-10-22T00:00:00+00:00",
-      "status": "pending"
+      "status": "completed"
     },
     {
-      "actual_home_margin": null,
+      "actual_home_margin": 3,
       "away_team": "James Madison",
       "elo_home_margin": -0.8,
       "event_id": "401869845",
-      "final_away_score": null,
-      "final_home_score": null,
+      "final_away_score": 31,
+      "final_home_score": 34,
       "home_team": "App State",
       "market_home_margin": -10.5,
       "parameters": {
@@ -2457,15 +2458,15 @@
       "points_per_play_home_margin": -9.3,
       "predicted_home_margin": -8.9,
       "start_time": "2026-10-22T23:00:00+00:00",
-      "status": "pending"
+      "status": "completed"
     },
     {
-      "actual_home_margin": null,
+      "actual_home_margin": -28,
       "away_team": "Liberty",
       "elo_home_margin": -1.6,
       "event_id": "401871056",
-      "final_away_score": null,
-      "final_home_score": null,
+      "final_away_score": 34,
+      "final_home_score": 6,
       "home_team": "Kennesaw State",
       "market_home_margin": -10.5,
       "parameters": {
@@ -2477,15 +2478,15 @@
       "points_per_play_home_margin": -14.8,
       "predicted_home_margin": -9.8,
       "start_time": "2026-10-22T23:00:00+00:00",
-      "status": "pending"
+      "status": "completed"
     },
     {
-      "actual_home_margin": null,
+      "actual_home_margin": 7,
       "away_team": "East Carolina",
       "elo_home_margin": 0.7,
       "event_id": "401862807",
-      "final_away_score": null,
-      "final_home_score": null,
+      "final_away_score": 34,
+      "final_home_score": 41,
       "home_team": "Memphis",
       "market_home_margin": 10.5,
       "parameters": {
@@ -2497,15 +2498,15 @@
       "points_per_play_home_margin": 9.2,
       "predicted_home_margin": 8.8,
       "start_time": "2026-10-22T23:30:00+00:00",
-      "status": "pending"
+      "status": "completed"
     },
     {
-      "actual_home_margin": null,
+      "actual_home_margin": -3,
       "away_team": "Duke",
       "elo_home_margin": -0.0,
       "event_id": "401858271",
-      "final_away_score": null,
-      "final_home_score": null,
+      "final_away_score": 19,
+      "final_home_score": 16,
       "home_team": "Virginia",
       "market_home_margin": 1.5,
       "parameters": {
@@ -2517,15 +2518,15 @@
       "points_per_play_home_margin": -2.6,
       "predicted_home_margin": 0.7,
       "start_time": "2026-10-23T23:00:00+00:00",
-      "status": "pending"
+      "status": "completed"
     },
     {
-      "actual_home_margin": null,
+      "actual_home_margin": 19,
       "away_team": "Massachusetts",
       "elo_home_margin": 0.0,
       "event_id": "401861965",
-      "final_away_score": null,
-      "final_home_score": null,
+      "final_away_score": 16,
+      "final_home_score": 35,
       "home_team": "UConn",
       "market_home_margin": 14.5,
       "parameters": {
@@ -2537,15 +2538,15 @@
       "points_per_play_home_margin": 0.1,
       "predicted_home_margin": 10.2,
       "start_time": "2026-10-23T23:00:00+00:00",
-      "status": "pending"
+      "status": "completed"
     },
     {
-      "actual_home_margin": null,
+      "actual_home_margin": -3,
       "away_team": "Army",
       "elo_home_margin": -1.5,
       "event_id": "401862808",
-      "final_away_score": null,
-      "final_home_score": null,
+      "final_away_score": 38,
+      "final_home_score": 35,
       "home_team": "Tulsa",
       "market_home_margin": 1.5,
       "parameters": {
@@ -2557,15 +2558,15 @@
       "points_per_play_home_margin": -3.0,
       "predicted_home_margin": 0.4,
       "start_time": "2026-10-24T00:30:00+00:00",
-      "status": "pending"
+      "status": "completed"
     },
     {
-      "actual_home_margin": null,
+      "actual_home_margin": 14,
       "away_team": "Air Force",
       "elo_home_margin": 0.0,
       "event_id": "401864525",
-      "final_away_score": null,
-      "final_home_score": null,
+      "final_away_score": 14,
+      "final_home_score": 28,
       "home_team": "Wyoming",
       "market_home_margin": -5.5,
       "parameters": {
@@ -2577,15 +2578,15 @@
       "points_per_play_home_margin": -5.5,
       "predicted_home_margin": -4.7,
       "start_time": "2026-10-24T01:00:00+00:00",
-      "status": "pending"
+      "status": "completed"
     },
     {
-      "actual_home_margin": null,
+      "actual_home_margin": 3,
       "away_team": "NC State",
       "elo_home_margin": -0.4,
       "event_id": "401858272",
-      "final_away_score": null,
-      "final_home_score": null,
+      "final_away_score": 28,
+      "final_home_score": 31,
       "home_team": "Stanford",
       "market_home_margin": -6.5,
       "parameters": {
@@ -2597,15 +2598,15 @@
       "points_per_play_home_margin": -8.8,
       "predicted_home_margin": -5.9,
       "start_time": "2026-10-24T02:30:00+00:00",
-      "status": "pending"
+      "status": "completed"
     },
     {
-      "actual_home_margin": null,
+      "actual_home_margin": 29,
       "away_team": "Pittsburgh",
       "elo_home_margin": 1.6,
       "event_id": "401858274",
-      "final_away_score": null,
-      "final_home_score": null,
+      "final_away_score": 23,
+      "final_home_score": 52,
       "home_team": "Miami (FL)",
       "market_home_margin": 20.5,
       "parameters": {
@@ -2617,15 +2618,15 @@
       "points_per_play_home_margin": 9.0,
       "predicted_home_margin": 15.9,
       "start_time": "2026-10-24T16:00:00+00:00",
-      "status": "pending"
+      "status": "completed"
     },
     {
-      "actual_home_margin": null,
+      "actual_home_margin": -7,
       "away_team": "Indiana",
       "elo_home_margin": -1.4,
       "event_id": "401858496",
-      "final_away_score": null,
-      "final_home_score": null,
+      "final_away_score": 13,
+      "final_home_score": 6,
       "home_team": "Michigan",
       "market_home_margin": -7.5,
       "parameters": {
@@ -2637,15 +2638,15 @@
       "points_per_play_home_margin": -6.0,
       "predicted_home_margin": -6.4,
       "start_time": "2026-10-24T16:00:00+00:00",
-      "status": "pending"
+      "status": "completed"
     },
     {
-      "actual_home_margin": null,
+      "actual_home_margin": 13,
       "away_team": "Texas Tech",
       "elo_home_margin": -2.6,
       "event_id": "401856840",
-      "final_away_score": null,
-      "final_home_score": null,
+      "final_away_score": 24,
+      "final_home_score": 37,
       "home_team": "Cincinnati",
       "market_home_margin": -10.5,
       "parameters": {
@@ -2657,15 +2658,15 @@
       "points_per_play_home_margin": -10.0,
       "predicted_home_margin": -9.2,
       "start_time": "2026-10-24T16:00:00+00:00",
-      "status": "pending"
+      "status": "completed"
     },
     {
-      "actual_home_margin": null,
+      "actual_home_margin": -21,
       "away_team": "LSU",
       "elo_home_margin": -1.0,
       "event_id": "401856728",
-      "final_away_score": null,
-      "final_home_score": null,
+      "final_away_score": 38,
+      "final_home_score": 17,
       "home_team": "Auburn",
       "market_home_margin": -7.5,
       "parameters": {
@@ -2677,15 +2678,15 @@
       "points_per_play_home_margin": -7.8,
       "predicted_home_margin": -6.6,
       "start_time": "2026-10-24T16:00:00+00:00",
-      "status": "pending"
+      "status": "completed"
     },
     {
-      "actual_home_margin": null,
+      "actual_home_margin": 39,
       "away_team": "California",
       "elo_home_margin": 2.3,
       "event_id": "401858270",
-      "final_away_score": null,
-      "final_home_score": null,
+      "final_away_score": 20,
+      "final_home_score": 59,
       "home_team": "SMU",
       "market_home_margin": 19.5,
       "parameters": {
@@ -2697,15 +2698,15 @@
       "points_per_play_home_margin": 8.0,
       "predicted_home_margin": 15.2,
       "start_time": "2026-10-24T16:00:00+00:00",
-      "status": "pending"
+      "status": "completed"
     },
     {
-      "actual_home_margin": null,
+      "actual_home_margin": 28,
       "away_team": "Rutgers",
       "elo_home_margin": 1.4,
       "event_id": "401858498",
-      "final_away_score": null,
-      "final_home_score": null,
+      "final_away_score": 14,
+      "final_home_score": 42,
       "home_team": "Northwestern",
       "market_home_margin": 16.5,
       "parameters": {
@@ -2717,15 +2718,15 @@
       "points_per_play_home_margin": 13.8,
       "predicted_home_margin": 13.8,
       "start_time": "2026-10-24T16:00:00+00:00",
-      "status": "pending"
+      "status": "completed"
     },
     {
-      "actual_home_margin": null,
+      "actual_home_margin": -4,
       "away_team": "West Virginia",
       "elo_home_margin": -1.1,
       "event_id": "401856841",
-      "final_away_score": null,
-      "final_home_score": null,
+      "final_away_score": 24,
+      "final_home_score": 20,
       "home_team": "TCU",
       "market_home_margin": 9.5,
       "parameters": {
@@ -2737,15 +2738,15 @@
       "points_per_play_home_margin": 3.2,
       "predicted_home_margin": 7.0,
       "start_time": "2026-10-24T16:00:00+00:00",
-      "status": "pending"
+      "status": "completed"
     },
     {
-      "actual_home_margin": null,
+      "actual_home_margin": 2,
       "away_team": "Rice",
       "elo_home_margin": 0.4,
       "event_id": "401862809",
-      "final_away_score": null,
-      "final_home_score": null,
+      "final_away_score": 49,
+      "final_home_score": 51,
       "home_team": "Florida Atlantic",
       "market_home_margin": 7.5,
       "parameters": {
@@ -2757,15 +2758,15 @@
       "points_per_play_home_margin": 5.8,
       "predicted_home_margin": 6.2,
       "start_time": "2026-10-24T16:00:00+00:00",
-      "status": "pending"
+      "status": "completed"
     },
     {
-      "actual_home_margin": null,
+      "actual_home_margin": 7,
       "away_team": "Western Michigan",
       "elo_home_margin": -0.0,
       "event_id": "401866450",
-      "final_away_score": null,
-      "final_home_score": null,
+      "final_away_score": 38,
+      "final_home_score": 45,
       "home_team": "Toledo",
       "market_home_margin": 3.0,
       "parameters": {
@@ -2777,15 +2778,15 @@
       "points_per_play_home_margin": 1.2,
       "predicted_home_margin": 2.3,
       "start_time": "2026-10-24T16:00:00+00:00",
-      "status": "pending"
+      "status": "completed"
     },
     {
-      "actual_home_margin": null,
+      "actual_home_margin": 1,
       "away_team": "Baylor",
       "elo_home_margin": -1.1,
       "event_id": "401856834",
-      "final_away_score": null,
-      "final_home_score": null,
+      "final_away_score": 24,
+      "final_home_score": 25,
       "home_team": "Kansas",
       "market_home_margin": -3.0,
       "parameters": {
@@ -2797,15 +2798,15 @@
       "points_per_play_home_margin": -4.8,
       "predicted_home_margin": -3.0,
       "start_time": "2026-10-24T17:00:00+00:00",
-      "status": "pending"
+      "status": "completed"
     },
     {
-      "actual_home_margin": null,
+      "actual_home_margin": 15,
       "away_team": "Akron",
       "elo_home_margin": 0.4,
       "event_id": "401866446",
-      "final_away_score": null,
-      "final_home_score": null,
+      "final_away_score": 20,
+      "final_home_score": 35,
       "home_team": "Kent State",
       "market_home_margin": 3.0,
       "parameters": {
@@ -2817,15 +2818,15 @@
       "points_per_play_home_margin": -2.6,
       "predicted_home_margin": 1.8,
       "start_time": "2026-10-24T17:00:00+00:00",
-      "status": "pending"
+      "status": "completed"
     },
     {
-      "actual_home_margin": null,
+      "actual_home_margin": -1,
       "away_team": "Miami (OH)",
       "elo_home_margin": -0.4,
       "event_id": "401866476",
-      "final_away_score": null,
-      "final_home_score": null,
+      "final_away_score": 28,
+      "final_home_score": 27,
       "home_team": "Central Michigan",
       "market_home_margin": -2.5,
       "parameters": {
@@ -2837,15 +2838,15 @@
       "points_per_play_home_margin": -3.1,
       "predicted_home_margin": -2.3,
       "start_time": "2026-10-24T17:00:00+00:00",
-      "status": "pending"
+      "status": "completed"
     },
     {
-      "actual_home_margin": null,
+      "actual_home_margin": 11,
       "away_team": "Oregon",
       "elo_home_margin": -0.4,
       "event_id": "401858495",
-      "final_away_score": null,
-      "final_home_score": null,
+      "final_away_score": 10,
+      "final_home_score": 21,
       "home_team": "Illinois",
       "market_home_margin": -9.5,
       "parameters": {
@@ -2857,15 +2858,15 @@
       "points_per_play_home_margin": -2.8,
       "predicted_home_margin": -7.1,
       "start_time": "2026-10-24T19:00:00+00:00",
-      "status": "pending"
+      "status": "completed"
     },
     {
-      "actual_home_margin": null,
+      "actual_home_margin": 8,
       "away_team": "BYU",
       "elo_home_margin": -2.7,
       "event_id": "401856835",
-      "final_away_score": null,
-      "final_home_score": null,
+      "final_away_score": 31,
+      "final_home_score": 39,
       "home_team": "UCF",
       "market_home_margin": -6.5,
       "parameters": {
@@ -2877,15 +2878,15 @@
       "points_per_play_home_margin": -6.1,
       "predicted_home_margin": -5.9,
       "start_time": "2026-10-24T19:30:00+00:00",
-      "status": "pending"
+      "status": "completed"
     },
     {
-      "actual_home_margin": null,
+      "actual_home_margin": 18,
       "away_team": "Michigan State",
       "elo_home_margin": 1.6,
       "event_id": "401858499",
-      "final_away_score": null,
-      "final_home_score": null,
+      "final_away_score": 10,
+      "final_home_score": 28,
       "home_team": "UCLA",
       "market_home_margin": 14.0,
       "parameters": {
@@ -2897,15 +2898,15 @@
       "points_per_play_home_margin": 11.7,
       "predicted_home_margin": 11.8,
       "start_time": "2026-10-24T19:30:00+00:00",
-      "status": "pending"
+      "status": "completed"
     },
     {
-      "actual_home_margin": null,
+      "actual_home_margin": 3,
       "away_team": "Tennessee",
       "elo_home_margin": -1.8,
       "event_id": "401856731",
-      "final_away_score": null,
-      "final_home_score": null,
+      "final_away_score": 24,
+      "final_home_score": 27,
       "home_team": "South Carolina",
       "market_home_margin": 2.5,
       "parameters": {
@@ -2917,15 +2918,15 @@
       "points_per_play_home_margin": -3.3,
       "predicted_home_margin": 1.0,
       "start_time": "2026-10-24T19:30:00+00:00",
-      "status": "pending"
+      "status": "completed"
     },
     {
-      "actual_home_margin": null,
+      "actual_home_margin": 11,
       "away_team": "Texas A&M",
       "elo_home_margin": 1.1,
       "event_id": "401856727",
-      "final_away_score": null,
-      "final_home_score": null,
+      "final_away_score": 20,
+      "final_home_score": 31,
       "home_team": "Alabama",
       "market_home_margin": 14.0,
       "parameters": {
@@ -2937,15 +2938,15 @@
       "points_per_play_home_margin": 5.2,
       "predicted_home_margin": 10.7,
       "start_time": "2026-10-24T19:30:00+00:00",
-      "status": "pending"
+      "status": "completed"
     },
     {
-      "actual_home_margin": null,
+      "actual_home_margin": 3,
       "away_team": "Iowa",
       "elo_home_margin": -0.7,
       "event_id": "401858497",
-      "final_away_score": null,
-      "final_home_score": null,
+      "final_away_score": 10,
+      "final_home_score": 13,
       "home_team": "Minnesota",
       "market_home_margin": -7.0,
       "parameters": {
@@ -2957,15 +2958,15 @@
       "points_per_play_home_margin": -5.4,
       "predicted_home_margin": -5.8,
       "start_time": "2026-10-24T19:30:00+00:00",
-      "status": "pending"
+      "status": "completed"
     },
     {
-      "actual_home_margin": null,
+      "actual_home_margin": -8,
       "away_team": "Oklahoma",
       "elo_home_margin": -0.4,
       "event_id": "401856730",
-      "final_away_score": null,
-      "final_home_score": null,
+      "final_away_score": 23,
+      "final_home_score": 15,
       "home_team": "Mississippi State",
       "market_home_margin": -4.5,
       "parameters": {
@@ -2977,7 +2978,7 @@
       "points_per_play_home_margin": 0.4,
       "predicted_home_margin": -3.1,
       "start_time": "2026-10-24T19:30:00+00:00",
-      "status": "pending"
+      "status": "completed"
     },
     {
       "actual_home_margin": null,
@@ -3180,12 +3181,12 @@
       "status": "pending"
     },
     {
-      "actual_home_margin": null,
+      "actual_home_margin": -21,
       "away_team": "Boise State",
       "elo_home_margin": -1.6,
       "event_id": "401860907",
-      "final_away_score": null,
-      "final_home_score": null,
+      "final_away_score": 31,
+      "final_home_score": 10,
       "home_team": "Washington State",
       "market_home_margin": -12.5,
       "parameters": {
@@ -3197,7 +3198,7 @@
       "points_per_play_home_margin": -13.7,
       "predicted_home_margin": -11.0,
       "start_time": "2026-10-24T22:00:00+00:00",
-      "status": "pending"
+      "status": "completed"
     },
     {
       "actual_home_margin": null,
@@ -3280,12 +3281,12 @@
       "status": "pending"
     },
     {
-      "actual_home_margin": null,
+      "actual_home_margin": 36,
       "away_team": "Iowa State",
       "elo_home_margin": 0.3,
       "event_id": "401856838",
-      "final_away_score": null,
-      "final_home_score": null,
+      "final_away_score": 3,
+      "final_home_score": 39,
       "home_team": "Arizona",
       "market_home_margin": 10.0,
       "parameters": {
@@ -3297,15 +3298,15 @@
       "points_per_play_home_margin": 5.2,
       "predicted_home_margin": 7.8,
       "start_time": "2026-10-24T23:30:00+00:00",
-      "status": "pending"
+      "status": "completed"
     },
     {
-      "actual_home_margin": null,
+      "actual_home_margin": 7,
       "away_team": "Ole Miss",
       "elo_home_margin": -0.8,
       "event_id": "401856732",
-      "final_away_score": null,
-      "final_home_score": null,
+      "final_away_score": 27,
+      "final_home_score": 34,
       "home_team": "Texas",
       "market_home_margin": 3.0,
       "parameters": {
@@ -3317,7 +3318,7 @@
       "points_per_play_home_margin": -0.7,
       "predicted_home_margin": 1.9,
       "start_time": "2026-10-24T23:30:00+00:00",
-      "status": "pending"
+      "status": "completed"
     },
     {
       "actual_home_margin": null,
@@ -3340,12 +3341,12 @@
       "status": "pending"
     },
     {
-      "actual_home_margin": null,
+      "actual_home_margin": 17,
       "away_team": "Vanderbilt",
       "elo_home_margin": 2.7,
       "event_id": "401856729",
-      "final_away_score": null,
-      "final_home_score": null,
+      "final_away_score": 17,
+      "final_home_score": 34,
       "home_team": "Kentucky",
       "market_home_margin": 10.5,
       "parameters": {
@@ -3357,15 +3358,15 @@
       "points_per_play_home_margin": 6.5,
       "predicted_home_margin": 8.7,
       "start_time": "2026-10-24T23:30:00+00:00",
-      "status": "pending"
+      "status": "completed"
     },
     {
-      "actual_home_margin": null,
+      "actual_home_margin": 17,
       "away_team": "USC",
       "elo_home_margin": -1.8,
       "event_id": "401858500",
-      "final_away_score": null,
-      "final_home_score": null,
+      "final_away_score": 7,
+      "final_home_score": 24,
       "home_team": "Wisconsin",
       "market_home_margin": -3.0,
       "parameters": {
@@ -3377,7 +3378,7 @@
       "points_per_play_home_margin": -1.8,
       "predicted_home_margin": -2.6,
       "start_time": "2026-10-24T23:30:00+00:00",
-      "status": "pending"
+      "status": "completed"
     },
     {
       "actual_home_margin": null,
@@ -3440,12 +3441,12 @@
       "status": "pending"
     },
     {
-      "actual_home_margin": null,
+      "actual_home_margin": 8,
       "away_team": "Houston",
       "elo_home_margin": 0.3,
       "event_id": "401856837",
-      "final_away_score": null,
-      "final_home_score": null,
+      "final_away_score": 13,
+      "final_home_score": 21,
       "home_team": "Utah",
       "market_home_margin": 6.5,
       "parameters": {
@@ -3457,14 +3458,14 @@
       "points_per_play_home_margin": 5.3,
       "predicted_home_margin": 5.4,
       "start_time": "2026-10-25T02:15:00+00:00",
-      "status": "pending"
+      "status": "completed"
     }
   ],
   "model_parameters": {
-    "elo_weight": 0.5,
-    "intercept": 0.0,
+    "elo_weight": 1.5,
+    "intercept": 5.4145,
     "market_anchor_weight": 0.7,
-    "points_per_play_weight": 0.5
+    "points_per_play_weight": 0.3487
   },
   "recommendations": [
     {
@@ -3894,5 +3895,5 @@
     }
   ],
   "season": 2026,
-  "updated_at": "2026-10-20T17:54:51.424606+00:00"
+  "updated_at": "2026-10-31T15:11:29.189692+00:00"
 }
