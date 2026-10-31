@@ -172,8 +172,8 @@
     "youngstownstate": 1490.0
   },
   "model_calibration": {
-    "baseline_validation_mae": 9.022,
-    "calibrated_validation_mae": 8.423,
+    "baseline_validation_mae": 8.27,
+    "calibrated_validation_mae": 8.099,
     "minimum_observations": 40,
     "observations": 100,
     "parameters": {
@@ -182,8 +182,8 @@
       "market_anchor_weight": 0.7,
       "points_per_play_weight": 0.3487
     },
-    "reviewed_at": "2026-10-31T15:11:29.189692+00:00",
-    "status": "updated",
+    "reviewed_at": "2026-10-31T15:11:44.752139+00:00",
+    "status": "unchanged",
     "validation_games": 20,
     "weekly_review": {
       "completed_games": 37,
@@ -3895,5 +3895,5 @@
     }
   ],
   "season": 2026,
-  "updated_at": "2026-10-31T15:11:29.189692+00:00"
+  "updated_at": "2026-10-31T15:11:44.752139+00:00"
 }
